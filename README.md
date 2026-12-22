@@ -84,7 +84,8 @@ Inter, IBM Plex Mono) are bundled in `assets/`.
 </html>
 ```
 
-The page must be served over `http(s)://`; opened as a `file://` it cannot load modules.
+The page works opened straight from disk (`file://`, tested in Chrome) or served over `http(s)://`;
+no local server is needed, because every module comes from kix or esm.sh.
 A fuller example (list, Kanban board, Gantt chart) is `standalone/sample.html` in `k-ds-web-internal`.
 
 **Tips**
