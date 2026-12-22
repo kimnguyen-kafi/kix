@@ -1,0 +1,38 @@
+Copyright (c) 2026 KAFI. All rights reserved.
+
+This repository and every file in it (the "Software"), including the compiled
+KAFI Design System ("kix") published under its version folders, are the
+proprietary and confidential property of KAFI.
+
+The Software is published at a public URL only so that web pages built by or
+for KAFI can load it in a browser. Its public availability grants no licence.
+
+Permitted use: loading the Software, unmodified, from its published URL in web
+pages, prototypes and products of KAFI, by KAFI employees and by contractors
+working for KAFI under written agreement.
+
+Without the prior written permission of KAFI, you may not:
+  - copy, download for reuse, mirror or redistribute the Software, in whole or
+    in part;
+  - modify, adapt, translate, decompile or reverse-engineer the Software, or
+    create derivative works from it;
+  - use the Software, or KAFI's names, logos and visual identity contained in
+    it, in any product or service not owned by KAFI;
+  - sublicense, sell, rent or otherwise transfer any right in the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL KAFI
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Third-party components
+----------------------
+The font files in the assets/ folders are not KAFI's property. They remain
+under their own licence, the SIL Open Font License 1.1, whose full text and
+copyright notices are in third-party/:
+  - Be Vietnam Pro: Copyright 2021 The Be Vietnam Pro Project Authors
+  - Inter: Copyright 2016 The Inter Project Authors
+  - IBM Plex Mono: Copyright 2017 IBM Corp.
+
+Enquiries about use of the Software: KAFI.
